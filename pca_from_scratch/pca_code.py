@@ -44,9 +44,9 @@ X = np.array([
     [1.1, 0.9]
 ])
 
-# Create PCA object
+#Create PCA object
 pca = PCA(n_components=1)
-# Transform data
+#Transform data
 X_transformed = pca.fit_transform(X)
 print("Original Shape:", X.shape)
 print("Transformed Shape:", X_transformed.shape)
